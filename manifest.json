@@ -1,0 +1,32 @@
+{
+  "id": "/floor-inventory-app/",
+  "name": "Amador",
+  "short_name": "Amador",
+  "description": "Amador floor inventory",
+  "start_url": "/floor-inventory-app/",
+  "scope": "/floor-inventory-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#166534",
+  "icons": [
+    {
+      "src": "/floor-inventory-app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/floor-inventory-app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/floor-inventory-app/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
